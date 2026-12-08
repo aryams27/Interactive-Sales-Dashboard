@@ -4,7 +4,8 @@
 An interactive Sales Performance Dashboard developed using Microsoft Excel to analyse and visualise sales data. The dashboard provides insights into revenue distribution across shipping companies, sales zones, customer segments, quarters and payment methods.
 
 ## Dashboard Preview
-Dashboard.png
+![Interactive-Sales-Dashboard](Dashboard.png)
+
 
 ## Objective
 To organise and analyse sales data and transform it into an interactive dashboard that helps users explore sales performance and identify revenue patterns through visual reports and dynamic filters.
